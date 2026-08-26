@@ -53,8 +53,8 @@ with an interactive Power BI dashboard.
 ##  Project Files
 
 - `superstore.ipynb` — Python EDA and analysis
-- `Superstore_Sales_Profitability_Dashboard.pbix` — Power BI dashboard
-- `Superstore_analysis_report.pdf` — Analysis Report
+- `Superstore_Sales_Profitability_Dashboard.pbix` — Interactive Power BI dashboard
+- `Superstore_analysis_report.pdf` — Complete Analysis Report
 - `images/` — Dashboard screenshots
 
 ##  Author
